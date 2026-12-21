@@ -1,0 +1,13 @@
+{
+  "name": "biomedical-review-studio",
+  "displayName": "六专家生物医学综述工作室",
+  "version": "1.1.0",
+  "description": "生物医学叙述性综述的选题与论证设计、领域深研（主动检索、引文滚雪球、反证检索、全文精读与研究卡片）、正文起草、科学编辑与润色、研究设计批判性评估、引用真实性核验、四位隔离虚拟审稿人独立模拟同行评审及按意见实质修订与验收。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "使用 /biomedical-review-studio 围绕我提供的几篇文章做领域深研，并给出领域研读简报",
+    "使用 /biomedical-review-studio 为我的生物医学综述确定核心问题并设计论证提纲",
+    "使用 /biomedical-review-studio 对这篇生物医学综述进行科学编辑与润色，保留已核事实与引用",
+    "使用 /biomedical-review-studio 启动四位虚拟审稿人对冻结稿进行独立模拟同行评审"
+  ]
+}

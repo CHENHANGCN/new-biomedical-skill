@@ -1,0 +1,11 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+
+# Local working files (never commit user manuscripts or downloaded full texts)
+review-work/
+*.bak
